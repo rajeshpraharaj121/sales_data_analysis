@@ -48,8 +48,8 @@ build predictive models. The goal is to answer key business questions:
 
 1. Clone the repository:
 ```bash
-   git clone https://github.com/rajeshpraharaj121/sales_data_analysis.git
-   cd sales_data_analysis
+   git clone https://github.com/rajeshpraharaj121/customer-sales-analysis.git
+   cd customer-sales-analysis
 ```
 
 2. Install dependencies:
@@ -129,3 +129,21 @@ build predictive models. The goal is to answer key business questions:
 ---
 
 ## Project Structure
+customer-sales-analysis/
+│
+├── README.md                         # Project documentation
+├──  sales_data analysis.ipynb        #Main analysis notebook
+└── sales_data_clean.csv              # Dataset   
+
+
+
+
+
+
+
+
+
+
+
+
+
