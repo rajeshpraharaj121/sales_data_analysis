@@ -1,0 +1,18 @@
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data files (optional, but good practice if large)
+# sales_data_clean.csv
