@@ -48,8 +48,8 @@ build predictive models. The goal is to answer key business questions:
 
 1. Clone the repository:
 ```bash
-   git clone https://github.com/yourusername/sales-data-analysis.git
-   cd sales-data-analysis
+   git clone https://github.com/rajeshpraharaj121/sales_data_analysis.git
+   cd sales_data_analysis
 ```
 
 2. Install dependencies:
